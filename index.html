@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#152358" />
+<title>Puzzle Quest: The Big Family Puzzle Game</title>
+<link rel="icon" href="./img/icon-192.png" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Puzzle Quest" />
+<link rel="apple-touch-icon" href="./img/icon-192.png" />
+
+  <script type="module" crossorigin src="./assets/index-DlFySZ9a.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DVs-8Xx-.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="modal-root"></div>
+<script>
+(function(){try{
+var ua=navigator.userAgent||'';
+var isIOS=/iPhone|iPad|iPod/.test(ua);
+var standalone=window.navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches;
+if(!isIOS||standalone||localStorage.getItem('pq_banner_dismissed'))return;
+var b=document.createElement('div');
+b.setAttribute('style','position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#152358;color:#fff;font-family:system-ui,sans-serif;font-size:15px;line-height:1.35;padding:12px 40px 12px 14px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.35)');
+b.innerHTML='Install Puzzle Quest: tap <b>Share</b>, then <b>&ldquo;Add to Home Screen&rdquo;</b>';
+var x=document.createElement('button');
+x.textContent='\u2715';x.setAttribute('aria-label','Dismiss');
+x.setAttribute('style','position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:16px;padding:4px;cursor:pointer');
+x.onclick=function(){localStorage.setItem('pq_banner_dismissed','1');b.remove();};
+b.appendChild(x);document.body.appendChild(b);
+}catch(e){}})();
+</script>
+</body>
+</html>
